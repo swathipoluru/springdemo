@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xmlns:context="http://www.springframework.org/schema/context"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans 
+           http://www.springframework.org/schema/beans/spring-beans.xsd
+           http://www.springframework.org/schema/context 
+           http://www.springframework.org/schema/context/spring-context.xsd">
+	
+	 <context:component-scan base-package="com.coders.first"></context:component-scan>
+		
+		<bean id="collection" class="com.coders.first.Collection" scope="singleton">
+		
+		<!--  <constructor-arg name="collectionId" index="0" value="101" ></constructor-arg>
+		<constructor-arg name="collectionName" index="1" value="swathi"></constructor-arg>
+		<constructor-arg name="collectionLocation" index="2" value="hyd"></constructor-arg> -->
+		
+		<property name="collectionId" value="101"></property>
+		<property name="collectionName" value="swarna"></property>
+		<property name="collectionLocation" value="bgl"></property>
+		
+		</bean>
+		
+		
+
+
+
+</beans>
+
+
+
+
+<!--  
+
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+          http://www.springframework.org/schema/beans
+          http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+      <bean id="student" class="com.coders.first.Student" scope="singleton">
+   
+   
+   <bean id="loc" class="com.coders.first.College">
+   <property name="id" value="101"></property>
+         <property name="name" value="swathi"></property></bean>  -
+         
+         
+        <bean class="com.coders.first.Address1" primary="true">
+   <property name="id" value="101"></property>
+         <property name="name" value="swathi"></property></bean> 
+         
+         
+         <bean class="com.coders.first.Address2">
+          <property name="id" value="102"></property>
+         <property name="name" value="swarna"></property></bean>   
+         
+         
+   
+     <bean id="student" class="com.coders.first.Student" scope="prototype" autowire="byName">   
+    
+    <bean id="student" class="com.coders.first.Student" scope="prototype" autowire="byType"> 
+    
+      <constructor-arg name="id" index="0" value="101"></constructor-arg>
+      <constructor-arg name="name" index="1"  value="swathi"></constructor-arg>
+       <constructor-arg name="age"  index="2" value="21"></constructor-arg>
+        <constructor-arg name="college" index="3"  ref="address1"></constructor-arg> 
+       
+       
+       
+        
+       <property name="id" value="101"></property>
+         <property name="name" value="swathi"></property>
+         <property name="age" value="21"></property>
+          <property name="college" value="vemu"></property> 
+    </bean>
+   
+
+</beans>           -->
